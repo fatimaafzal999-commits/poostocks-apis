@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.bg-gainers-losers-card-1 {
+    background-image: url('../../public/assets/images/symbol.svg');
+}
+

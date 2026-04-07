@@ -1,0 +1,48 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# Composer
+/vendor
+auth.json
+
+# NPM / frontend
+/node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Vite / build
+/public/build
+/public/hot
+/public/storage
+
+# Laravel storage & cache (keep directory structure via nested .gitignore)
+/storage/*.key
+
+# PHPUnit / testing
+.phpunit.result.cache
+.phpunit.cache
+/coverage
+
+# IDE & editors
+/.fleet
+/.idea
+/.vscode
+
+# OS
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs (root-level)
+*.log
+
+# Optional local tooling
+Homestead.json
+Homestead.yaml
